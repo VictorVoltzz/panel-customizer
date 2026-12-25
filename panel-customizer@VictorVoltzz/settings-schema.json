@@ -1,0 +1,1 @@
+{"config-json":{"default":"{}","description":"","file":"CustomWidgets.py","type":"custom","widget":"PanelCustomizerEditor"},"layout":{"page-panels":{"sections":["section-editor"],"title":"Panels","type":"page"},"pages":["page-panels"],"section-editor":{"keys":["config-json"],"title":"Panel Customizer","type":"section"},"type":"layout"}}
